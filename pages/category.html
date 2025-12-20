@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Figma | project</title>
     <link rel="icon" href="./images/headers/link-icon.webp">
-    <link rel="stylesheet" href="./sass/main.scss" />
-    <link rel="stylesheet" href="./sass/main.css" />
+    <link rel="stylesheet" href="../sass/main.scss" />
+    <link rel="stylesheet" href="../sass/main.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -20,14 +20,14 @@
         <!-- Logo -->
         <div class="logo">
           <a href="/"
-            ><img src="./images/headers/logo (01).png" alt="logo"
+            ><img src="../images/headers/logo (01).png" alt="logo"
           /></a>
         </div>
 
         <!-- Catalog -->
         <button class="catalog-btn">
           <i class="fa-solid fa-bars"
-            ><img src="./images/headers/menu.png" alt="burger"
+            ><img src="../images/headers/menu.png" alt="burger"
           /></i>
           Каталог
         </button>
@@ -36,7 +36,7 @@
         <div class="search">
           <input type="text" placeholder="Найти товар" />
           <i class="fa-solid fa-magnifying-glass"
-            ><img src="./images/headers/search.png" alt=""
+            ><img src="../images/headers/search.png" alt=""
           /></i>
         </div>
 
@@ -44,19 +44,19 @@
         <div class="actions">
           <div class="action">
             <i class="fa-regular fa-heart"
-              ><img src="./images/headers/Frame 211.png" alt=""
+              ><img src="../images/headers/Frame 211.png" alt=""
             /></i>
             <span>Избранное</span>
           </div>
           <div class="action">
             <i class="fa-solid fa-box"
-              ><img src="./images/headers/Frame 211 (1).png" alt=""
+              ><img src="../images/headers/Frame 211 (1).png" alt=""
             /></i>
             <span>Продукты</span>
           </div>
           <div class="action">
             <i class="fa-solid fa-cart-shopping"
-              ><img src="images/headers/Frame 211 (2).png" alt=""
+              ><img src="../images/headers/Frame 211 (2).png" alt=""
             /></i>
             <span>Корзина</span>
           </div>
@@ -64,17 +64,30 @@
 
         <!-- User -->
         <div class="user">
-          <img src="./images/headers/aleksey.png" alt="user" />
+          <img src="../images/headers/aleksey.png" alt="user" />
           <span>Алексей</span>
           <i class="fa-solid fa-chevron-down">˅</i>
         </div>
       </div>
     </header>
+    <main>
+      <section class="market-zone">
+  <div class="wrap">
+    <h2 class="market-zone__heading">Каталог</h2>
+
+    <div class="tile-board" id="tileBoard">
+      <!-- JS orqali kartalar -->
+    </div>
+  </div>
+</section>
+
+
+    </main>
 <footer class="footer">
   <div class="container footer-container">
     <div class="footer__left">
       <div class="logo">
-        <span class="logo__icon"><img src="./images/footer/logo (2).png" alt=""></span>
+        <span class="logo__icon"><img src="../images/footer/logo (2).png" alt=""></span>
       </div>
   
 
@@ -88,14 +101,14 @@
   </div>
     <div class="footer__right">
       <div class="socials">
-        <a href="#"><img src="./images/footer/instagram.png" alt=""></a>
-        <a href="#"><img src="./images/footer/vkontakte.png" alt=""></a>
-        <a href="#"><img src="./images/footer/facebook.png" alt=""></a>
-        <a href="#"><img src="./images/footer/ok.png" alt=""></a>
+        <a href="#"><img src="../images/footer/instagram.png" alt=""></a>
+        <a href="#"><img src="../images/footer/vkontakte.png" alt=""></a>
+        <a href="#"><img src="../images/footer/facebook.png" alt=""></a>
+        <a href="#"><img src="../images/footer/ok.png" alt=""></a>
       </div>
       <div class="dad">
-        <div class="phone"><img src="./images/footer/phone.png" alt=""> 8 800 777 33 33</div>
-       <div class="author">Дизайн <img src="./images/footer/logo-zasovskiy-small-black.png" alt=""></div>
+        <div class="phone"><img src="../images/footer/phone.png" alt=""> 8 800 777 33 33</div>
+       <div class="author">Дизайн <img src="../images/footer/logo-zasovskiy-small-black.png" alt=""></div>
       </div>
   </div>
   
@@ -103,6 +116,7 @@
     
        </div>
 </footer>
-
+<script src="../js/category.js"></script>
+<script src="../js/home.js"></script>
   </body>
 </html>

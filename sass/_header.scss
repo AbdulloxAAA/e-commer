@@ -15,15 +15,18 @@ box-shadow: 0 6px 10px #0000001A;
 
 /* Logo */
 .logo {
+  margin-left: 20px;
   display: flex;
   align-items: center;
   gap: 8px;
   font-weight: bold;
   font-size: 18px;
   padding-right: 40px;
-  &-icon {
-    font-size: 22px;
+a{
+  .logo__smile{
+    display: none;
   }
+}
 }
 
 /* Catalog button */
@@ -119,7 +122,8 @@ padding-right: 24px;
 }
 .img-home{
   background-image: url(../images/home-aaaa.png);
-width: 1351px;
+width: 100%;
+margin: 0 auto;
 height: 202px;
 font-family: Rubik;
 .home-container{
@@ -187,4 +191,129 @@ height: 202px;
 .catalog-list a.active {
   color: #FF6633;
   font-weight: bold;
+}
+
+@media (max-width: 992px) {
+  .header-container {
+    gap: 12px;
+  }
+
+  .logo {
+    padding-right: 16px;
+    font-size: 16px;
+    a{
+      .logo__icon{
+        display: none;
+      }
+      .logo__smile{
+      display: flex;
+    }
+  }}
+
+  .catalog-btn {
+    width: 110px;
+    padding: 0;
+    justify-content: center;
+
+    span {
+      display: none; // "Каталог" yozuvi yo‘qoladi
+    }
+  }
+
+  .search {
+    margin-right: 16px;
+  }
+
+  .actions {
+    gap: 16px;
+
+    .action span {
+      display: none;
+    }
+  }
+
+  .user {
+    span {
+      display: none;
+    }
+  }
+
+  .catalog {
+    padding: 20px;
+  }
+}
+@media (max-width: 768px) {
+  .header-container {
+    flex-wrap: wrap;
+    padding: 12px 0;
+  }
+
+  .logo {
+    order: 1;
+  }
+
+  .catalog-btn {
+    order: 2;
+  }
+
+  .user {
+   display: none;
+  }
+
+  .search {
+    order: 4;
+    width: 100%;
+
+  }
+
+  .actions {
+    display: none;
+  }
+
+  .catalog {
+    top: 60px;
+  }
+
+  .catalog-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .catalog-list li {
+    width: 100%;
+    margin-bottom: 16px;
+  }
+}
+@media (max-width: 480px) {
+  .logo {
+    font-size: 14px;
+
+    &-icon {
+      font-size: 18px;
+    }
+  }
+
+  .user img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .img-home {
+    height: auto;
+    padding: 20px 0;
+
+    .home-container {
+      flex-direction: column;
+      text-align: center;
+
+      h2 {
+        font-size: 28px;
+      }
+
+      img {
+        width: 200px;
+        height: auto;
+      }
+    }
+  }
 }

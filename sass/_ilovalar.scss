@@ -1,71 +1,90 @@
 .application {
   font-family: Rubik;
   padding-bottom: 120px;
+
   h3 {
+    margin-top: 120px;
     font-size: 36px;
     font-weight: 700;
     color: #414141;
     margin-bottom: 40px;
   }
-  .applications {
-    display: flex;
-    align-items: center;
 
-    gap: 40px;
-    &-left {
-      background-color: #fcd5ba;
-      width: 584px;
-      height: 200px;
-      border-radius: 4px;
-      display: flex;
-      align-items: center;
-      gap: 31px;
-      h5 {
-        padding: 30px 0 0 40px;
-        width: 250px;
-        font-size: 24px;
-        font-weight: 700;
-        color: #414141;
-      }
-      p {
-        padding: 6px 0 44px 40px;
-        width: 300px;
-        color: #414141;
-      }
-      img {
-        width: 206px;
-        height: 138px;
-        border-radius: 10px;
-        display: inline-block;
-        box-shadow: 0px 8px 47px 0px #c85a3582;
-        transform: rotate(12deg) skew(-5deg, -3deg);
-      }
+}
+.bonus-section {
+  padding: 40px 0;
+  background-color: #fffaf0;
+  font-family: Rubik;
+}
+
+.bonus-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+
+  @media (max-width: 992px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.bonus-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 40px 30px 40px;
+  border-radius: 4px;
+  overflow: hidden;
+&:hover{
+  box-shadow: 0px 8px 16px 0px #CA936080;
+}
+  @media (max-width: 576px) {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .card-text {
+    max-width: 60%;
+
+    @media (max-width: 576px) {
+      max-width: 100%;
     }
-    &-right {
-      .right-content {
-        padding-top: 10px;
-        left: 35px;
-        top: 40px;
-        width: 250px;
-        position: relative;
-        background-color: #e5ffde;
-        height: 140px;
-        h5 {
-          font-size: 24px;
-          font-weight: 700;
-          color: #414141;
-          margin-bottom: 8px;
-        }
-        p {
-          color: #414141;
-        }
-        
-      }
-      img{
-        margin-top: -135px;
-        height: 200px;
-        border-radius: 4px;
+
+    h4 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #414141;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #6b6b6b;
+    }
+  }
+
+  .card-image {
+    img {
+      max-width: 240px;
+      width: 100%;
+border-radius: 4px;
+      @media (max-width: 576px) {
+        max-width: 160px;
       }
     }
   }
+}
+
+.card-orange {
+  background-color: #FCD5BA;
+    img{
+      transform: rotate(12deg) skew(-5deg, -3deg);
+      box-shadow: 0px 8px 47px 0px #C85A3582;
+
+    }
+}
+
+.card-green {
+  background-color: #e9ffe0;
 }
