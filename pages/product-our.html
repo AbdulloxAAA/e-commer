@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Figma | project</title>
-    <link rel="icon" href="./images/headers/link-icon.webp">
+    <link rel="icon" href="./images/headers/link-icon.webp" />
     <link rel="stylesheet" href="../sass/main.scss" />
     <link rel="stylesheet" href="../sass/main.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -15,14 +15,20 @@
     />
   </head>
   <body>
-   <header class="header">
+    <header class="header">
       <div class="container header-container">
         <!-- Logo -->
         <div class="logo">
           <a href="/"
-            ><img class="logo__icon" src="../images/headers/logo (01).png" alt="logo"
-          /> 
-        <img class="logo__smile" src="../images/headers/logo-smile.png" alt=""></a>
+            ><img
+              class="logo__icon"
+              src="../images/headers/logo (01).png"
+              alt="logo" />
+            <img
+              class="logo__smile"
+              src="../images/headers/logo-smile.png"
+              alt=""
+          /></a>
         </div>
 
         <!-- Catalog -->
@@ -35,9 +41,9 @@
         <div class="catalog" id="catalog">
           <div class="container catalog-container">
             <ul class="catalog-list">
-              <li><a href="">Молоко, сыр, яйцо</a></li>
-              <li><a href="">Хлеб</a></li>
-              <li><a href="">Фрукты и овощи</a></li>
+              <li><a href="/">Авторизация</a></li>
+              <li><a href="../pages/product-our.html">Все продукты</a></li>
+              <li><a href="../pages/category.html">Каталог</a></li>
               <li><a href="">Замороженные продукты</a></li>
             </ul>
             <ul class="catalog-list">
@@ -95,56 +101,62 @@
         </div>
       </div>
     </header>
-<main>
-    <section class="products-section">
+    <main>
+      <section class="products-section">
         <div class="container">
           <h2 class="section-title">Все продукты</h2>
-        <div class="products-row"></div>
+          <div class="products-row"></div>
 
-        <div class="pagination">
+          <div class="pagination">
             <button class="prev">&laquo;</button>
             <button class="page active">1</button>
             <button class="page">2</button>
             <button class="page">3</button>
             <button class="next">&raquo;</button>
+          </div>
         </div>
-        </div>
-    </section>
-</main>
-<footer class="footer">
-  <div class="container footer-container">
-    <div class="footer__left">
-      <div class="logo">
-        <span class="logo__icon"><img src="../images/footer/logo (2).png" alt=""></span>
-      </div>
-  
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer__left">
+          <div class="logo">
+            <span class="logo__icon"
+              ><img src="../images/footer/logo (2).png" alt=""
+            /></span>
+          </div>
 
-    <nav class="footer__nav">
-      <a href="#">О компании</a>
-      <a href="#">Контакты</a>
-      <a href="#">Вакансии</a>
-      <a href="#">Статьи</a>
-      <a href="#">Политика обработки персональных данных</a>
-    </nav>
-  </div>
-    <div class="footer__right">
-      <div class="socials">
-        <a href="#"><img src="../images/footer/instagram.png" alt=""></a>
-        <a href="#"><img src="../images/footer/vkontakte.png" alt=""></a>
-        <a href="#"><img src="../images/footer/facebook.png" alt=""></a>
-        <a href="#"><img src="../images/footer/ok.png" alt=""></a>
+          <nav class="footer__nav">
+            <a href="#">О компании</a>
+            <a href="#">Контакты</a>
+            <a href="#">Вакансии</a>
+            <a href="#">Статьи</a>
+            <a href="#">Политика обработки персональных данных</a>
+          </nav>
+        </div>
+        <div class="footer__right">
+          <div class="socials">
+            <a href="#"><img src="../images/footer/instagram.png" alt="" /></a>
+            <a href="#"><img src="../images/footer/vkontakte.png" alt="" /></a>
+            <a href="#"><img src="../images/footer/facebook.png" alt="" /></a>
+            <a href="#"><img src="../images/footer/ok.png" alt="" /></a>
+          </div>
+          <div class="dad">
+            <div class="phone">
+              <img src="../images/footer/phone.png" alt="" /> 8 800 777 33 33
+            </div>
+            <div class="author">
+              Дизайн
+              <img
+                src="../images/footer/logo-zasovskiy-small-black.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="dad">
-        <div class="phone"><img src="../images/footer/phone.png" alt=""> 8 800 777 33 33</div>
-       <div class="author">Дизайн <img src="../images/footer/logo-zasovskiy-small-black.png" alt=""></div>
-      </div>
-  </div>
-  
-       
-    
-       </div>
-</footer>
-<script src="../js/home.js"></script>
-<script src="../js/product-our.js"></script>
+    </footer>
+    <script src="../js/home.js"></script>
+    <script src="../js/product-our.js"></script>
   </body>
 </html>

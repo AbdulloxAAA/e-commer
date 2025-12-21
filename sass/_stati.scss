@@ -80,7 +80,7 @@ column-gap: 40px;
     }
   }
 }
-@media (max-width: 1024px) {
+@media (max-width: 1190px) {
   .stati {
     .stati-header {
       h3 {
@@ -91,6 +91,7 @@ column-gap: 40px;
     .stati-cards {
       grid-template-columns: repeat(2, 1fr);
       column-gap: 30px;
+      row-gap: 30px;
     }
 
     .card {
@@ -103,12 +104,11 @@ column-gap: 40px;
 }
 
 /* ================= MOBILE (768px) ================= */
-@media (max-width: 768px) {
+@media (max-width: 790px) {
   .stati {
     padding-bottom: 60px;
 
     .stati-header {
-      flex-direction: column;
       gap: 15px;
 
       h3 {

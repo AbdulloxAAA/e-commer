@@ -20,18 +20,49 @@
         <!-- Logo -->
         <div class="logo">
           <a href="/"
-            ><img src="../images/headers/logo (01).png" alt="logo"
+            ><img
+              class="logo__icon"
+              src="../images/headers/logo (01).png"
+              alt="logo" />
+            <img
+              class="logo__smile"
+              src="../images/headers/logo-smile.png"
+              alt=""
           /></a>
         </div>
 
         <!-- Catalog -->
-        <button class="catalog-btn">
+        <button class="catalog-btn" onclick="toggleCatalog()">
           <i class="fa-solid fa-bars"
             ><img src="../images/headers/menu.png" alt="burger"
           /></i>
           Каталог
         </button>
-
+        <div class="catalog" id="catalog">
+          <div class="container catalog-container">
+            <ul class="catalog-list">
+              <li><a href="/">Авторизация</a></li>
+              <li><a href="../pages/product-our.html">Все продукты</a></li>
+              <li><a href="../pages/category.html">Каталог</a></li>
+              <li><a href="">Замороженные продукты</a></li>
+            </ul>
+            <ul class="catalog-list">
+              <li><a href="">Напитки</a></li>
+              <li><a href="">Кондитерские изделия</a></li>
+              <li><a href="">Чай, кофе</a></li>
+            </ul>
+            <ul class="catalog-list">
+              <li><a href="">Бакалея</a></li>
+              <li><a href="">Здоровое питание</a></li>
+              <li><a href="">Зоотовары</a></li>
+            </ul>
+            <ul class="catalog-list">
+              <li><a href="">Непродовольственные товары</a></li>
+              <li><a href="">Детское питание</a></li>
+              <li><a href="">Мясо, птица, колбаса</a></li>
+            </ul>
+          </div>
+        </div>
         <!-- Search -->
         <div class="search">
           <input type="text" placeholder="Найти товар" />
@@ -66,13 +97,14 @@
         <div class="user">
           <img src="../images/headers/aleksey.png" alt="user" />
           <span>Алексей</span>
-          <i class="fa-solid fa-chevron-down">˅</i>
+          <i class="fa-solid fa-chevron-down"></i>
         </div>
       </div>
     </header>
     <main>
       <section class="market-zone">
-  <div class="wrap">
+  <div class="wrap container">
+     <a class="a1" href="../index.html">Главная </a> > <a class="a2" href="/"> Каталог</a>
     <h2 class="market-zone__heading">Каталог</h2>
 
     <div class="tile-board" id="tileBoard">

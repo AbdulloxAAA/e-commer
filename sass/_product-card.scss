@@ -64,8 +64,8 @@ box-shadow: 1px 2px 4px 0px #0000001A;
         height: 45px;
         margin-top: -55px;
         display: inline-block;
-        padding-right: 197px;
-        margin-left: -30px;
+        padding-right: 177px;
+        margin-left: -20px;
       }
       .price-old{
 display: inline-block;
@@ -79,10 +79,13 @@ color: #606060;
         color: #414141;
         font-weight: 400;
         width: 250px;
+        height: 48px;
         padding: 8px 0;
+        margin-left: 12px;
       }
       .star{
         margin-bottom: 8px;
+        margin-left: 10px;
       }
       button{
         margin: 0 auto;
@@ -174,7 +177,7 @@ box-shadow: 1px 2px 4px 0px #0000001A;
         margin-top: -55px;
         display: inline-block;
         padding-right: 197px;
-        margin-left: -30px;
+        margin-left: -20px;
       }
       .price-old{
 display: inline-block;
@@ -189,9 +192,11 @@ color: #606060;
         font-weight: 400;
         width: 250px;
         padding: 8px 0;
+        margin-left: 11px;
       }
       .star{
         margin-bottom: 8px;
+        margin-left: 10px;
       }
       button{
         margin: 0 auto;
@@ -284,24 +289,20 @@ box-shadow: 1px 2px 4px 0px #0000001A;
         margin-top: -55px;
         display: inline-block;
         padding-right: 197px;
-        margin-left: -30px;
-      }
-      .price-old{
-display: inline-block;
-justify-content: flex-end;
- width: 71px;
-        height: 45px;
-color: #606060;
+        margin-left: -20px;
       }
       .description{
         font-size: 16px;
         color: #414141;
         font-weight: 400;
         width: 250px;
+        height: 48px;
         padding: 8px 0;
+        margin-left: 10px;
       }
       .star{
         margin-bottom: 8px;
+        margin-left: 9px;
       }
       button{
         margin: 0 auto;
@@ -326,7 +327,7 @@ color: #606060;
     }
   }
 }
-@media (max-width: 1150px) {
+@media (max-width: 1200px) {
   .product-section {
     .product-row,
     .product2-row,
@@ -343,11 +344,19 @@ color: #606060;
     .product3-row {
       grid-template-columns: repeat(2, 2fr);
       gap: 20px;
-    }
+    
 
     .product-card {
       max-width: 100%;
-    }
+      .description{
+        width: 100%;
+      }
+      button{
+        width: 95%;
+        margin-left: 10px;
+        margin-right: 10px;
+      }
+    }}
   }
 }
 @media (max-width: 768px) {
@@ -363,7 +372,7 @@ color: #606060;
     .product-row,
     .product2-row,
     .product3-row {
-      grid-template-columns: repeat(1, 1fr) !important;
+      grid-template-columns: repeat(2, 1fr) !important;
       gap: 16px;
     
 
@@ -377,10 +386,99 @@ color: #606060;
       }
 
       .description {
-        width: 100%;
+        width: 90%;
       }
       .price-new {
         padding-right: 200px;
+      }
+    }}
+  }
+}
+@media (max-width: 651px) {
+  .product-section {
+    padding: 40px 0;
+
+    .product-header {
+      h3 {
+        font-size: 30px;
+      }
+    }
+
+    .product-row,
+    .product2-row,
+    .product3-row {
+      grid-template-columns: repeat(2, 1fr) !important;
+      gap: 16px;
+    
+
+    .product-card {
+      max-width: 100% ;
+      .back-img{
+width: 100%;
+      }
+.span{
+  left: 210px;
+}
+      button {
+        width: 90%;
+      }
+      .description {
+        width: 90%;
+        font-size: 12px;
+        font-weight: 400;
+      }
+      .price-new {
+        padding-right: 180px;
+        font-size: 14px;
+      }
+      .price-old{
+        font-size: 12px;
+      }
+    }}
+  }
+}
+@media (max-width: 600px) {
+  .product-section {
+    padding: 40px 0;
+
+    .product-header {
+      h3 {
+        font-size: 30px;
+      }
+    }
+
+    .product-row,
+    .product2-row,
+    .product3-row {
+      grid-template-columns: repeat(2, 1fr) !important;
+      gap: 16px;
+
+    .product-card {
+      width: 70%;
+      background-color: blue;
+      .back-img{
+width: 100%;
+      }
+.span{
+  left: 140px;
+  top: -140px;
+}
+      button {
+        width: 90%;
+      }
+      .description {
+        width: 80%;
+        height: 12%;
+        font-size: 12px;
+        font-weight: 400;
+        margin-bottom: 5px;
+      }
+      .price-new {
+        padding-right: 100px;
+        font-size: 14px;
+      }
+      .price-old{
+        font-size: 12px;
       }
     }}
   }
