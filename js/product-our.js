@@ -11,7 +11,7 @@ const products = [
     name: "Колбаса сырокопченая МЯСНАЯ ИСТОРИЯ Сальчичон ",
      rating:"★★★★★",
     price: "44,50 ₽",
-    img: "../images/product-cards/yogli-kapchonni.png",
+    img: "../images/product-cards/togil-kapcho.jpg",
   },
   {
     id: 3,
