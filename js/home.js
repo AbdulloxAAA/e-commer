@@ -1,3 +1,7 @@
+const loading=document.querySelector(".loading");
+window.addEventListener("load", ()=>{
+  loading.classList.add("loading-hidden")
+})
 function toggleCatalog() {
   document.getElementById("catalog").classList.toggle("active");
 }

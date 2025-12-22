@@ -549,15 +549,15 @@ body {
   width: 250px;
   height: 40px;
   border-radius: 4px;
-  border: 1px solid #70C05B;
-  color: #70C05B;
+  border: 1px solid #70c05b;
+  color: #70c05b;
   font-style: 17px;
   font-weight: 400;
   margin-bottom: 8px;
 }
 .product-section .product-row .product-card button:hover {
-  background-color: #FF6633;
-  border: 1px solid #FF6633;
+  background-color: #ff6633;
+  border: 1px solid #ff6633;
   color: white;
   transition: 0.6s;
 }
@@ -659,15 +659,15 @@ body {
   width: 255px;
   height: 40px;
   border-radius: 4px;
-  border: 1px solid #70C05B;
-  color: #70C05B;
+  border: 1px solid #70c05b;
+  color: #70c05b;
   font-style: 17px;
   font-weight: 400;
   margin-bottom: 8px;
 }
 .product-section .product2-row .product-card button:hover {
-  background-color: #FF6633;
-  border: 1px solid #FF6633;
+  background-color: #ff6633;
+  border: 1px solid #ff6633;
   color: white;
   transition: 0.6s;
 }
@@ -763,15 +763,15 @@ body {
   width: 255px;
   height: 40px;
   border-radius: 4px;
-  border: 1px solid #70C05B;
-  color: #70C05B;
+  border: 1px solid #70c05b;
+  color: #70c05b;
   font-style: 17px;
   font-weight: 400;
   margin-bottom: 8px;
 }
 .product-section .product3-row .product-card button:hover {
-  background-color: #FF6633;
-  border: 1px solid #FF6633;
+  background-color: #ff6633;
+  border: 1px solid #ff6633;
   color: white;
   transition: 0.6s;
 }
@@ -1520,5 +1520,78 @@ body {
   .products-section .products-row .product-card .add-btn {
     margin-top: 2px;
     padding: 7px;
+  }
+}
+.loading {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-backdrop-filter: blur(60px);
+          backdrop-filter: blur(60px);
+  background-color: rgba(187, 224, 255, 0.83);
+  z-index: 5;
+  opacity: 1;
+}
+
+.loading-hidden {
+  opacity: 0;
+  z-index: -2;
+}
+
+.loader {
+  position: relative;
+  width: 164px;
+  height: 164px;
+}
+
+.loader::before, .loader::after {
+  content: "";
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background-color: #ffc507;
+  left: 50%;
+  top: 50%;
+  animation: rotate 1s ease-in infinite;
+}
+
+.loader::after {
+  width: 20px;
+  height: 20px;
+  background-color: #FF3D00;
+  animation: rotate 1s ease-in infinite, moveY 1s ease-in infinite;
+}
+
+@keyframes moveY {
+  0%, 100% {
+    top: 10%;
+  }
+  45%, 55% {
+    top: 59%;
+  }
+  60% {
+    top: 40%;
+  }
+}
+@keyframes rotate {
+  0% {
+    transform: translate(-50%, -100%) rotate(0deg) scale(1, 1);
+  }
+  25% {
+    transform: translate(-50%, 0%) rotate(180deg) scale(1, 1);
+  }
+  45%, 55% {
+    transform: translate(-50%, 100%) rotate(180deg) scale(3, 0.5);
+  }
+  60% {
+    transform: translate(-50%, 100%) rotate(180deg) scale(1, 1);
+  }
+  75% {
+    transform: translate(-50%, 0%) rotate(270deg) scale(1, 1);
+  }
+  100% {
+    transform: translate(-50%, -100%) rotate(360deg) scale(1, 1);
   }
 }/*# sourceMappingURL=main.css.map */
